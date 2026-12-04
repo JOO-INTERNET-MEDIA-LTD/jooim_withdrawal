@@ -39,7 +39,7 @@
 039	Tárhely cron URL-je (titkos):
 040	Az egyszer használatos e-mailes hozzáférési hivatkozás használhatósági ideje. Elvárt tartomány: 5–240 perc; ajánlott alapérték: 30.
 041	Tartalmazza
-042	Online elállás a szerződéstől
+042	Elállási jog
 043	Joobox-támogatás ehhez a modulhoz
 044	Nyelv
 045	Nyelvfüggetlen URL-ek külső hivatkozáslistákhoz:
@@ -90,7 +90,7 @@
 090	Visszaküldési cím / utasítások
 091	Futásidejű konfiguráció:
 092	Beállítások mentése
-093	A fogyasztó elállási jogának biztonságos online gyakorlása és kezelése.
+093	Biztosítson online űrlapot a szerződéselálláshoz, és kezelje a benyújtott kérelmeket a háttérirodában.
 094	Biztonsági, munkamenet- és visszaélési korlátok
 095	Munkamenet abszolút korlátja (perc)
 096	Munkamenet inaktivitási korlátja (perc)

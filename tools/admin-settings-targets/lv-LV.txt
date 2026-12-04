@@ -39,7 +39,7 @@
 039	Hostinga cron URL (slepenais):
 040	Cik ilgi vienreizējā e-pasta piekļuves saite paliek izmantojama. Paredzamais diapazons: 5–240 minūtes; ieteicamā noklusējuma vērtība: 30.
 041	Iekļauts
-042	Atteikšanās no līguma tiešsaistē
+042	Atteikuma tiesības
 043	Joobox atbalsts šim modulim
 044	Valoda
 045	No valodas neatkarīgi URL ārējiem saišu sarakstiem:
@@ -90,7 +90,7 @@
 090	Atgriešanas adrese / norādījumi
 091	Izpildlaika konfigurācija:
 092	Saglabāt iestatījumus
-093	Droša patērētāja atteikuma tiesību izmantošana un pārvaldība tiešsaistē.
+093	Nodrošiniet tiešsaistes veidlapu līguma atsaukšanai un pārvaldiet iesniegtos pieprasījumus aizmugurējā birojā.
 094	Drošības, sesijas un ļaunprātīgas izmantošanas limiti
 095	Sesijas absolūtais limits (minūtes)
 096	Sesijas neaktivitātes limits (minūtes)

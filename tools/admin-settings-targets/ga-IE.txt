@@ -39,7 +39,7 @@
 039	URL cron óstála (rúnda):
 040	An fad a bhíonn an nasc rochtana aonuaire sa ríomhphost inúsáidte. Raon ionchais: 5–240 nóiméad; réamhshocrú molta: 30.
 041	San áireamh
-042	Tarraingt siar ó chonradh ar líne
+042	Ceart tarraingt siar
 043	Tacaíocht Joobox don mhodúl seo
 044	Teanga
 045	URLanna neodracha ó thaobh teanga do liostaí seachtracha nasc:
@@ -90,7 +90,7 @@
 090	Seoladh / treoracha fillte
 091	Cumraíocht ama rite:
 092	Sábháil socruithe
-093	Feidhmiú agus riar slán ar líne ar cheart tarraingthe siar an tomhaltóra.
+093	Cuir foirm ar líne ar fáil chun conradh a tharraingt siar agus bainistigh iarratais a chuirtear isteach sa chúloifig.
 094	Teorainneacha slándála, seisiúin agus mí-úsáide
 095	Teorainn iomlán seisiúin (nóiméid)
 096	Teorainn neamhghníomhaíochta seisiúin (nóiméid)

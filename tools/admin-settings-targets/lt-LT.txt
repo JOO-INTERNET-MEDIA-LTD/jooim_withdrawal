@@ -39,7 +39,7 @@
 039	Prieglobos cron URL (slaptas):
 040	Kiek laiko galima naudoti vienkartinę el. pašto prieigos nuorodą. Tikėtinas intervalas: 5–240 minučių; rekomenduojama numatytoji reikšmė: 30.
 041	Įtraukta
-042	Sutarties atsisakymas internetu
+042	Teisė atsisakyti sutarties
 043	„Joobox“ pagalba šiam moduliui
 044	Kalba
 045	Nuo kalbos nepriklausomi URL išoriniams nuorodų sąrašams:
@@ -90,7 +90,7 @@
 090	Grąžinimo adresas / nurodymai
 091	Vykdymo konfigūracija:
 092	Išsaugoti nustatymus
-093	Saugus vartotojo teisės atsisakyti sutarties įgyvendinimas ir administravimas internetu.
+093	Pateikite internetinę sutarties atsisakymo formą ir tvarkykite pateiktas užklausas „back office“.
 094	Saugos, seanso ir piktnaudžiavimo ribos
 095	Absoliuti seanso riba (minutėmis)
 096	Seanso neaktyvumo riba (minutėmis)

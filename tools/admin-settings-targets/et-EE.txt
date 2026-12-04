@@ -39,7 +39,7 @@
 039	Hostingu cron-i URL (salajane):
 040	Kui kaua on ühekordne e-posti juurdepääsulink kasutatav. Eeldatav vahemik: 5–240 minutit; soovituslik vaikeväärtus: 30.
 041	Sisaldub
-042	Veebipõhine lepingust taganemine
+042	Taganemisõigus
 043	Jooboxi tugi sellele moodulile
 044	Keel
 045	Keeleliselt neutraalsed URL-id välistele lingiloenditele:
@@ -90,7 +90,7 @@
 090	Tagastusaadress / juhised
 091	Käitusaegne konfiguratsioon:
 092	Salvesta seaded
-093	Tarbija taganemisõiguse turvaline veebipõhine kasutamine ja haldamine.
+093	Esitage veebipõhine lepingust taganemise vorm ja hallake esitatud taotlusi tagakontoris.
 094	Turbe-, seansi- ja väärkasutuspiirangud
 095	Seansi absoluutne piirang (minutites)
 096	Seansi tegevusetuse piirang (minutites)

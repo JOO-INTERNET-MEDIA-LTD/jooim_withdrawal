@@ -1,4 +1,6 @@
-# JOOIM Withdrawal — Odstąpienie od umowy online
+# Prawo do odstąpienia od umowy
+
+Udostępnij internetowy formularz odstąpienia od umowy i zarządzaj złożonymi wnioskami w panelu administracyjnym.
 
 [English](README.md) · [Slovenčina](README.sk.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Polski](README.pl.md)
 

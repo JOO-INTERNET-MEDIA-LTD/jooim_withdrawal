@@ -39,7 +39,7 @@
 039	URL cron del alojamiento (secreta):
 040	Tiempo durante el que puede utilizarse el enlace de acceso de un solo uso enviado por correo. Intervalo esperado: 5–240 minutos; valor recomendado: 30.
 041	Incluido
-042	Desistimiento contractual en línea
+042	Derecho de desistimiento
 043	Soporte de Joobox para este módulo
 044	Idioma
 045	URL independientes del idioma para listas de enlaces externas:
@@ -90,7 +90,7 @@
 090	Dirección de devolución / instrucciones
 091	Configuración de ejecución:
 092	Guardar ajustes
-093	Ejercicio y administración seguros en línea del derecho de desistimiento del consumidor.
+093	Ofrezca un formulario en línea para el desistimiento del contrato y gestione las solicitudes recibidas en el área de administración.
 094	Seguridad, sesión y límites contra abusos
 095	Límite absoluto de sesión (minutos)
 096	Límite de inactividad de sesión (minutos)

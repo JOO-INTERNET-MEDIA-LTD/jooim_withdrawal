@@ -39,7 +39,7 @@
 039	URL gostiteljskega crona (skriven):
 040	Kako dolgo je enkratna povezava za dostop v e-poštnem sporočilu uporabna. Pričakovani razpon: 5–240 minut; priporočena privzeta vrednost: 30.
 041	Vključeno
-042	Spletni odstop od pogodbe
+042	Pravica do odstopa od pogodbe
 043	Podpora Joobox za ta modul
 044	Jezik
 045	Jezikovno nevtralni URL-ji za zunanje sezname povezav:
@@ -90,7 +90,7 @@
 090	Naslov / navodila za vračilo
 091	Konfiguracija med izvajanjem:
 092	Shrani nastavitve
-093	Varno spletno uveljavljanje in upravljanje potrošnikove pravice do odstopa.
+093	Poskrbite za spletni obrazec za odstop od pogodbe in upravljajte oddane zahteve v zaledni pisarni.
 094	Omejitve varnosti, seje in zlorab
 095	Absolutna omejitev seje (minute)
 096	Omejitev nedejavnosti seje (minute)

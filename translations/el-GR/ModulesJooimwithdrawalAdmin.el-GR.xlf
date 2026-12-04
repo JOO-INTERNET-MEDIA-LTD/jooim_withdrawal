@@ -126,10 +126,6 @@
         <source>Customer email</source>
         <target>Email πελάτη</target>
       </trans-unit>
-      <trans-unit id="0b5864f567238ef8c2ff214994789ed3" resname="Customer Right of Withdrawal">
-        <source>Customer Right of Withdrawal</source>
-        <target>Ηλεκτρονική υπαναχώρηση από σύμβαση</target>
-      </trans-unit>
       <trans-unit id="e299b273bfe65f12d5c5e635a00d0d08" resname="Customer-facing contact address for withdrawal communication. Use an actively monitored mailbox; do not enter the customer’s email here.">
         <source>Customer-facing contact address for withdrawal communication. Use an actively monitored mailbox; do not enter the customer’s email here.</source>
         <target>Διεύθυνση επικοινωνίας που εμφανίζεται στον πελάτη για θέματα υπαναχώρησης. Χρησιμοποιήστε γραμματοκιβώτιο που παρακολουθείται ενεργά· μην εισάγετε εδώ το email του πελάτη.</target>
@@ -610,6 +606,10 @@
         <source>Product</source>
         <target>Προϊόν</target>
       </trans-unit>
+      <trans-unit id="31d52b4d928eda07550a59c2693b0c3d" resname="Provide an online form for contract withdrawal and manage submitted requests in the back office.">
+        <source>Provide an online form for contract withdrawal and manage submitted requests in the back office.</source>
+        <target>Παρέχετε μια ηλεκτρονική φόρμα για ανάκληση σύμβασης και διαχειριστείτε τα αιτήματα που υποβάλλονται στο back office.</target>
+      </trans-unit>
       <trans-unit id="fed94c98dce5cf7158450628d5f232c6" resname="Public entry:">
         <source>Public entry:</source>
         <target>Δημόσια είσοδος:</target>
@@ -698,6 +698,10 @@
         <source>Returned goods received</source>
         <target>Τα επιστραφέντα προϊόντα παραλήφθηκαν</target>
       </trans-unit>
+      <trans-unit id="d3ce89ac902a70f1524e8b17418c05ce" resname="Right of Withdrawal">
+        <source>Right of Withdrawal</source>
+        <target>Δικαίωμα υπαναχώρησης</target>
+      </trans-unit>
       <trans-unit id="340047998cd91b899900eed231cc7fef" resname="Runtime configuration:">
         <source>Runtime configuration:</source>
         <target>Ρύθμιση παραμέτρων χρόνου εκτέλεσης:</target>
@@ -709,10 +713,6 @@
       <trans-unit id="5d113f2038d289f391614c39043629e8" resname="Scope">
         <source>Scope</source>
         <target>Έκταση</target>
-      </trans-unit>
-      <trans-unit id="508878a506066b8fadfa321807415ee0" resname="Secure online exercise and administration of the consumer right of withdrawal.">
-        <source>Secure online exercise and administration of the consumer right of withdrawal.</source>
-        <target>Ασφαλής ηλεκτρονική άσκηση και διαχείριση του δικαιώματος υπαναχώρησης του καταναλωτή.</target>
       </trans-unit>
       <trans-unit id="2fae32629d4ef4fc6341f1751b405e45" resname="Security">
         <source>Security</source>

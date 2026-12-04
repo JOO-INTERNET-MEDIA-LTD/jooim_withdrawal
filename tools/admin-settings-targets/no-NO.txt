@@ -39,7 +39,7 @@
 039	Cron-adresse for hosting (hemmelig):
 040	Hvor lenge engangstilgangslenken i e-posten kan brukes. Forventet område: 5–240 minutter; anbefalt standard: 30.
 041	Inkludert
-042	Nettbasert angrerett
+042	Angrerett
 043	Joobox-støtte for denne modulen
 044	Språk
 045	Språknøytrale adresser for eksterne lenkelister:
@@ -90,7 +90,7 @@
 090	Returadresse / instruksjoner
 091	Kjøretidskonfigurasjon:
 092	Lagre innstillinger
-093	Sikker nettbasert bruk og administrasjon av forbrukerens angrerett.
+093	Oppgi et elektronisk skjema for tilbaketrekking av kontrakt og administrer innsendte forespørsler på bakkontoret.
 094	Sikkerhets-, økt- og misbruksgrenser
 095	Absolutt øktgrense (minutter)
 096	Grense for inaktiv økt (minutter)
