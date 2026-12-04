@@ -39,7 +39,7 @@
 039	URL cron hébergée (secrète) :
 040	Définit la durée pendant laquelle le lien d’accès unique envoyé par e-mail reste utilisable. Plage attendue : 5–240 minutes ; valeur par défaut recommandée : 30.
 041	Incluse
-042	Rétractation du contrat en ligne
+042	Droit de rétractation
 043	Support Joobox pour ce module
 044	Langue
 045	URL indépendantes de la langue pour les listes de liens externes :
@@ -90,7 +90,7 @@
 090	Adresse de retour / instructions
 091	Configuration d’exécution :
 092	Enregistrer les paramètres
-093	Exercice en ligne sécurisé et gestion du droit de rétractation du consommateur.
+093	Proposez un formulaire de rétractation en ligne et gérez les demandes reçues dans le back-office.
 094	Limites de sécurité, de session et de prévention des abus
 095	Limite absolue de session (minutes)
 096	Limite d’inactivité de session (minutes)

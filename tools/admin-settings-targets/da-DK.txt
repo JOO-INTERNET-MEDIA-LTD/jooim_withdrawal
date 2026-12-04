@@ -39,7 +39,7 @@
 039	Hosting-cron-URL (hemmelig):
 040	Hvor længe engangslinket i e-mailen kan bruges. Forventet interval: 5–240 minutter; anbefalet standard: 30.
 041	Inkluderet
-042	Onlinefortrydelse af aftale
+042	Fortrydelsesret
 043	Joobox-support til dette modul
 044	Sprog
 045	Sprogneutrale URL'er til eksterne linklister:
@@ -90,7 +90,7 @@
 090	Returadresse / vejledning
 091	Kørselskonfiguration:
 092	Gem indstillinger
-093	Sikker onlineudøvelse og administration af forbrugerens fortrydelsesret.
+093	Angiv en onlineformular til kontrakttilbagetrækning, og administrer indsendte anmodninger i backoffice.
 094	Sikkerheds-, sessions- og misbrugsgrænser
 095	Absolut sessionsgrænse (minutter)
 096	Grænse for sessionsinaktivitet (minutter)

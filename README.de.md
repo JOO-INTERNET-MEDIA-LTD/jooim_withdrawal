@@ -1,4 +1,6 @@
-# JOOIM Withdrawal — Online-Vertragswiderruf
+# Widerrufsrecht
+
+Stellen Sie ein Online-Formular für den Widerruf von Verträgen bereit und verwalten Sie eingereichte Anträge im Backoffice.
 
 [English](README.md) · [Slovenčina](README.sk.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Polski](README.pl.md)
 

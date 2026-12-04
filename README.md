@@ -1,11 +1,13 @@
-# Customer Right of Withdrawal
+# Right of Withdrawal
+
+Provide an online form for contract withdrawal and manage submitted requests in the back office.
 
 Lets customers exercise and administer the right of withdrawal through authenticated or verified guest flows, with retained records, mail/PDF support and Back Office processing.
 
 | | |
 | --- | --- |
 | Module | `jooim_withdrawal` |
-| Source version | `1.00.01` |
+| Source version | `1.00.02` |
 | Target platforms | PrestaShop 8.x and 9.x; staging validation required |
 | Author | JOO INTERNET MEDIA LTD |
 
@@ -81,4 +83,4 @@ The shared manager shows one eligible “PrestaShop module by joobox.eu” credi
 
 ## GitHub update check
 
-The configuration page shows the installed version, latest verified release metadata and last check in UTC. Cached checks are limited to six hours unless manually refreshed. No code is downloaded or installed automatically. Use an approved installation asset such as `jooim_withdrawal-1.00.01.zip` with its matching SHA256; an example filename is not proof that a release has been published.
+The configuration page shows the installed version, latest verified release metadata and last check in UTC. Cached checks are limited to six hours unless manually refreshed. No code is downloaded or installed automatically. Use an approved installation asset such as `jooim_withdrawal-1.00.02.zip` with its matching SHA256; an example filename is not proof that a release has been published.

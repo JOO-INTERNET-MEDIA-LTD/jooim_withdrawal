@@ -39,7 +39,7 @@
 039	Hosting-Cron-URL (geheim):
 040	Legt fest, wie lange der einmalige E-Mail-Zugangslink verwendet werden kann. Erwarteter Bereich: 5–240 Minuten; empfohlener Standardwert: 30.
 041	Enthalten
-042	Online-Vertragswiderruf
+042	Widerrufsrecht
 043	Joobox-Support für dieses Modul
 044	Sprache
 045	Sprachneutrale URLs für externe Linklisten:
@@ -90,7 +90,7 @@
 090	Rücksendeadresse / Anweisungen
 091	Laufzeitkonfiguration:
 092	Einstellungen speichern
-093	Sichere Online-Ausübung und Verwaltung des Verbraucherwiderrufsrechts.
+093	Stellen Sie ein Online-Formular für den Widerruf von Verträgen bereit und verwalten Sie eingereichte Anträge im Backoffice.
 094	Sicherheits-, Sitzungs- und Missbrauchsgrenzwerte
 095	Absolute Sitzungsgrenze (Minuten)
 096	Inaktivitätsgrenze der Sitzung (Minuten)

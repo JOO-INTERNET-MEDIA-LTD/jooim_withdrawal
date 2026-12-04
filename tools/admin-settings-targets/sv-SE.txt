@@ -39,7 +39,7 @@
 039	Webbhotellets cron-URL (hemlig):
 040	Hur länge engångslänken för åtkomst i e-postmeddelandet kan användas. Förväntat intervall: 5–240 minuter; rekommenderat standardvärde: 30.
 041	Ingår
-042	Frånträde från avtal online
+042	Ångerrätt
 043	Joobox-support för denna modul
 044	Språk
 045	Språkneutrala URL:er för externa länklistor:
@@ -90,7 +90,7 @@
 090	Returadress / anvisningar
 091	Körtidskonfiguration:
 092	Spara inställningar
-093	Säker onlineutövning och administration av konsumentens ångerrätt.
+093	Tillhandahåll ett onlineformulär för återkallande av kontrakt och hantera inlämnade förfrågningar i backoffice.
 094	Gränser för säkerhet, session och missbruk
 095	Absolut sessionsgräns (minuter)
 096	Gräns för sessionsinaktivitet (minuter)

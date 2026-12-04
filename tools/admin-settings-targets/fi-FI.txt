@@ -39,7 +39,7 @@
 039	Palvelun cron-URL (salainen):
 040	Kuinka kauan sähköpostin kertakäyttöinen pääsylinkki on käytettävissä. Odotettu alue: 5–240 minuuttia; suositeltu oletus: 30.
 041	Sisältyy
-042	Sopimuksen peruuttaminen verkossa
+042	Peruuttamisoikeus
 043	Joobox-tuki tälle moduulille
 044	Kieli
 045	Kielestä riippumattomat URL-osoitteet ulkoisille linkkiluetteloille:
@@ -90,7 +90,7 @@
 090	Palautusosoite / ohjeet
 091	Ajonaikainen määritys:
 092	Tallenna asetukset
-093	Kuluttajan peruuttamisoikeuden turvallinen käyttäminen ja hallinta verkossa.
+093	Tarjoa online-lomake sopimuksen peruuttamista varten ja hallinnoi lähetettyjä pyyntöjä taustatoimistossa.
 094	Suojaus-, istunto- ja väärinkäyttörajat
 095	Istunnon ehdoton aikaraja (minuuttia)
 096	Istunnon toimettomuusraja (minuuttia)

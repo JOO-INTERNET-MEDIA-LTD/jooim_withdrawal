@@ -1,4 +1,6 @@
-# JOOIM Withdrawal — Online odstúpenie od zmluvy
+# Odstúpenie od zmluvy
+
+Sprístupnite online formulár na odstúpenie od zmluvy a spravujte prijaté žiadosti v administrácii.
 
 [English](README.md) · [Slovenčina](README.sk.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Polski](README.pl.md)
 

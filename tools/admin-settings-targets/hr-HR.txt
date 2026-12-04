@@ -39,7 +39,7 @@
 039	URL adresa hosting crona (tajna):
 040	Koliko dugo jednokratna poveznica za pristup iz e-poruke ostaje upotrebljiva. Očekivani raspon: 5–240 minuta; preporučena zadana vrijednost: 30.
 041	Uključeno
-042	Mrežni odustanak od ugovora
+042	Pravo na jednostrani raskid
 043	Joobox podrška za ovaj modul
 044	Jezik
 045	Jezično neutralne URL adrese za vanjske popise poveznica:
@@ -90,7 +90,7 @@
 090	Adresa / upute za povrat
 091	Konfiguracija tijekom izvođenja:
 092	Spremi postavke
-093	Sigurno mrežno ostvarivanje i upravljanje pravom potrošača na odustanak.
+093	Omogućite online obrazac za povlačenje ugovora i upravljajte podnesenim zahtjevima u pozadinskom uredu.
 094	Ograničenja sigurnosti, sesije i zlouporabe
 095	Apsolutno ograničenje sesije (minute)
 096	Ograničenje neaktivnosti sesije (minute)

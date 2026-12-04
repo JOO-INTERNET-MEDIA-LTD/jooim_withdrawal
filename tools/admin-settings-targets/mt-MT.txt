@@ -39,7 +39,7 @@
 039	URL cron tal-hosting (sigriet):
 040	Kemm iddum tista’ tintuża l-link ta’ aċċess ta’ darba fl-email. Firxa mistennija: 5–240 minuta; valur predefinit rakkomandat: 30.
 041	Inkluż
-042	Irtirar minn kuntratt online
+042	Dritt ta’ rtirar
 043	Appoġġ Joobox għal dan il-modulu
 044	Lingwa
 045	URLs newtrali għal-lingwa għal listi esterni ta’ links:
@@ -90,7 +90,7 @@
 090	Indirizz / struzzjonijiet tar-ritorn
 091	Konfigurazzjoni waqt it-tħaddim:
 092	Issejvja s-settings
-093	Eżerċizzju u amministrazzjoni siguri online tad-dritt tal-konsumatur għall-irtirar.
+093	Ipprovdi formola onlajn għall-irtirar tal-kuntratt u mmaniġġja t-talbiet sottomessi fil-back office.
 094	Limiti tas-sigurtà, tas-sessjoni u tal-abbuż
 095	Limitu assolut tas-sessjoni (minuti)
 096	Limitu ta’ inattività tas-sessjoni (minuti)

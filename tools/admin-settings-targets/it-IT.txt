@@ -39,7 +39,7 @@
 039	URL cron dell’hosting (segreto):
 040	Durata di utilizzo del link di accesso monouso inviato via e-mail. Intervallo previsto: 5–240 minuti; valore consigliato: 30.
 041	Incluso
-042	Recesso contrattuale online
+042	Diritto di recesso
 043	Assistenza Joobox per questo modulo
 044	Lingua
 045	URL indipendenti dalla lingua per elenchi link esterni:
@@ -90,7 +90,7 @@
 090	Indirizzo di restituzione / istruzioni
 091	Configurazione di runtime:
 092	Salva impostazioni
-093	Esercizio e amministrazione sicuri online del diritto di recesso del consumatore.
+093	Fornire un modulo online per il recesso del contratto e gestire le richieste presentate nel back office.
 094	Sicurezza, sessione e limiti antiabuso
 095	Limite assoluto della sessione (minuti)
 096	Limite di inattività della sessione (minuti)

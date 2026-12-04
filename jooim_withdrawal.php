@@ -36,7 +36,7 @@ use JooInternetMedia\PrestaShop\Module\JooimWithdrawal\Service\WithdrawalStatusP
 
 class Jooim_Withdrawal extends Module
 {
-    public const VERSION = '1.00.01';
+    public const VERSION = '1.00.02';
     private const FRONT_ASSET_BASENAME = 'front-footer-v4';
     public const GITHUB_REPOSITORY_URL = 'https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_withdrawal';
     public const GITHUB_RELEASES_URL = 'https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_withdrawal/releases/latest';
@@ -68,12 +68,12 @@ class Jooim_Withdrawal extends Module
         parent::__construct();
 
         $this->displayName = $this->trans(
-            'Customer Right of Withdrawal',
+            'Right of Withdrawal',
             [],
             self::TRANS_ADMIN
         );
         $this->description = $this->trans(
-            'Secure online exercise and administration of the consumer right of withdrawal.',
+            'Provide an online form for contract withdrawal and manage submitted requests in the back office.',
             [],
             self::TRANS_ADMIN
         );

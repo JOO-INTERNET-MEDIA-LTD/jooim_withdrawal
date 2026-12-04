@@ -39,7 +39,7 @@
 039	URL cron al găzduirii (secret):
 040	Perioada în care linkul unic de acces din e-mail rămâne utilizabil. Interval estimat: 5–240 de minute; valoare implicită recomandată: 30.
 041	Inclus
-042	Retragere online din contract
+042	Drept de retragere
 043	Asistență Joobox pentru acest modul
 044	Limbă
 045	URL-uri neutre din punct de vedere lingvistic pentru liste externe de linkuri:
@@ -90,7 +90,7 @@
 090	Adresa / instrucțiunile de returnare
 091	Configurație în timpul rulării:
 092	Salvează setările
-093	Exercitarea și administrarea online în siguranță a dreptului de retragere al consumatorului.
+093	Furnizați un formular online pentru retragerea contractului și gestionați cererile transmise în back office.
 094	Limite de securitate, sesiune și abuz
 095	Limita absolută a sesiunii (minute)
 096	Limita de inactivitate a sesiunii (minute)

@@ -1,4 +1,6 @@
-# JOOIM Withdrawal — Rétractation contractuelle en ligne
+# Droit de rétractation
+
+Proposez un formulaire de rétractation en ligne et gérez les demandes reçues dans le back-office.
 
 [English](README.md) · [Slovenčina](README.sk.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Polski](README.pl.md)
 

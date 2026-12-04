@@ -126,10 +126,6 @@
         <source>Customer email</source>
         <target>Correo del cliente</target>
       </trans-unit>
-      <trans-unit id="0b5864f567238ef8c2ff214994789ed3" resname="Customer Right of Withdrawal">
-        <source>Customer Right of Withdrawal</source>
-        <target>Desistimiento contractual en línea</target>
-      </trans-unit>
       <trans-unit id="e299b273bfe65f12d5c5e635a00d0d08" resname="Customer-facing contact address for withdrawal communication. Use an actively monitored mailbox; do not enter the customer’s email here.">
         <source>Customer-facing contact address for withdrawal communication. Use an actively monitored mailbox; do not enter the customer’s email here.</source>
         <target>Dirección de contacto visible para el cliente para comunicaciones sobre desistimientos. Utilice un buzón supervisado activamente; no introduzca aquí el correo del cliente.</target>
@@ -610,6 +606,10 @@
         <source>Product</source>
         <target>Producto</target>
       </trans-unit>
+      <trans-unit id="31d52b4d928eda07550a59c2693b0c3d" resname="Provide an online form for contract withdrawal and manage submitted requests in the back office.">
+        <source>Provide an online form for contract withdrawal and manage submitted requests in the back office.</source>
+        <target>Ofrezca un formulario en línea para el desistimiento del contrato y gestione las solicitudes recibidas en el área de administración.</target>
+      </trans-unit>
       <trans-unit id="fed94c98dce5cf7158450628d5f232c6" resname="Public entry:">
         <source>Public entry:</source>
         <target>Entrada pública:</target>
@@ -698,6 +698,10 @@
         <source>Returned goods received</source>
         <target>Productos devueltos recibidos</target>
       </trans-unit>
+      <trans-unit id="d3ce89ac902a70f1524e8b17418c05ce" resname="Right of Withdrawal">
+        <source>Right of Withdrawal</source>
+        <target>Derecho de desistimiento</target>
+      </trans-unit>
       <trans-unit id="340047998cd91b899900eed231cc7fef" resname="Runtime configuration:">
         <source>Runtime configuration:</source>
         <target>Configuración de ejecución:</target>
@@ -709,10 +713,6 @@
       <trans-unit id="5d113f2038d289f391614c39043629e8" resname="Scope">
         <source>Scope</source>
         <target>Alcance</target>
-      </trans-unit>
-      <trans-unit id="508878a506066b8fadfa321807415ee0" resname="Secure online exercise and administration of the consumer right of withdrawal.">
-        <source>Secure online exercise and administration of the consumer right of withdrawal.</source>
-        <target>Ejercicio y administración seguros en línea del derecho de desistimiento del consumidor.</target>
       </trans-unit>
       <trans-unit id="2fae32629d4ef4fc6341f1751b405e45" resname="Security">
         <source>Security</source>

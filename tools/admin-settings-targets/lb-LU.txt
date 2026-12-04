@@ -39,7 +39,7 @@
 039	Cron-URL vum Hosting (geheim):
 040	Wéi laang den eemolegen E-Mail-Zougangslink benotzbar bleift. Erwaarte Beräich: 5–240 Minutten; recommandéiert: 30.
 041	Enthalen
-042	Online-Récktrëtt vum Kontrakt
+042	Récktrëttsrecht
 043	Joobox-Ënnerstëtzung fir dëse Modul
 044	Sprooch
 045	Sproochneutral URLen fir extern Linklëschten:
@@ -90,7 +90,7 @@
 090	Retouradress / Instruktiounen
 091	Lafzäitkonfiguratioun:
 092	Astellunge späicheren
-093	Sécher Online-Ausübung a Verwaltung vum Récktrëttsrecht vum Verbraucher.
+093	Gitt en Online Formulaire fir Kontrakt zréckzéien a verwalten ofginn Ufroen am Back Office.
 094	Sécherheets-, Sessiouns- a Mëssbrauchsgrenzen
 095	Absolut Sessiounsgrenz (Minutten)
 096	Sessiounsinaktivitéitsgrenz (Minutten)

@@ -39,7 +39,7 @@
 039	URL cron do alojamento (secreto):
 040	Período durante o qual a ligação de acesso de utilização única enviada por e-mail permanece válida. Intervalo previsto: 5–240 minutos; valor recomendado: 30.
 041	Incluído
-042	Resolução contratual em linha
+042	Direito de livre resolução
 043	Suporte Joobox para este módulo
 044	Idioma
 045	URL independentes do idioma para listas externas de ligações:
@@ -90,7 +90,7 @@
 090	Endereço de devolução / instruções
 091	Configuração de execução:
 092	Guardar definições
-093	Exercício e administração seguros em linha do direito de resolução do consumidor.
+093	Disponibilize um formulário online para a livre resolução do contrato e faça a gestão dos pedidos na administração.
 094	Segurança, sessão e limites contra abusos
 095	Limite absoluto da sessão (minutos)
 096	Limite de inatividade da sessão (minutos)

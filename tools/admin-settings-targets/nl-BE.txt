@@ -39,7 +39,7 @@
 039	Hosting-cron-URL (geheim):
 040	Hoe lang de eenmalige toegangslink in de e-mail bruikbaar blijft. Verwacht bereik: 5–240 minuten; aanbevolen standaard: 30.
 041	Inbegrepen
-042	Online herroeping van de overeenkomst
+042	Herroepingsrecht
 043	Joobox-ondersteuning voor deze module
 044	Taal
 045	Taalneutrale URL's voor externe linklijsten:
@@ -90,7 +90,7 @@
 090	Retouradres / instructies
 091	Runtimeconfiguratie:
 092	Instellingen opslaan
-093	Veilige online uitoefening en administratie van het herroepingsrecht van de consument.
+093	Zorg voor een online formulier voor contractherroeping en beheer ingediende verzoeken in de backoffice.
 094	Limieten voor beveiliging, sessies en misbruik
 095	Absolute sessielimiet (minuten)
 096	Limiet voor sessie-inactiviteit (minuten)
